@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Nomor Lisensi</title>
+</head>
+<body>
+    <h2>Daftar Pelatih</h2>
+
+    <form action="nomorlisensi.html" method="post">
+        <label for="nama">Nama Pelatih:</label>
+        <input type="text" id="nama" name="nama">
+
+        <label for="cabang_olahraga">Cabang Olahraga:</label>
+        <input type="text" id="cabang_olahraga" name="cabang_olahraga">
+
+        <label for="status_lisensi">Status Lisensi:</label>
+        <select id="status_lisensi" name="status_lisensi">
+            <option value="masih_berlaku" selected>Masih Berlaku</option>
+            <option value="expired">Expired</option>
+        </select>
+
+        <input type="submit" value="Simpan Perubahan">
+</body>
+</html>
